@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viking Arsenal – Videos</title>
+<style>
+  body { margin: 0; background: #16161f; color: #e8e6e0; font: 17px/1.5 system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 1000px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { margin: 0 0 4px; }
+  h2 { margin: 0 0 4px; font-size: 1.35rem; }
+  p { margin: 0 0 12px; color: #b9b6ad; }
+  a { color: #e0a84e; }
+  section { margin-top: 40px; padding: 12px; border-radius: 8px; scroll-margin-top: 12px; }
+  section:target { background: #22222f; }
+  video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 6px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Viking Arsenal – Videos</h1>
+  <p><a href="https://thunderstore.io/c/valheim/p/Pscht/VikingArsenal/">Mod on Thunderstore</a> · <a href="https://discord.gg/USv6carPmZ">Discord</a></p>
+
+  <section id="sling"><h2>Sling</h2><p>Against a Greydwarf Brute, ending with exploding ammo.</p>
+    <video controls playsinline preload="none" poster="images/sling_video.jpg" src="media/sling.mp4"></video></section>
+  <section id="flail"><h2>Flail</h2><p>Chain hits, ground slams and clouds of dust.</p>
+    <video controls playsinline preload="none" poster="images/flail_video.jpg" src="media/flail.mp4"></video></section>
+  <section id="leap_staff"><h2>Leap staffs</h2><p>Leaping and teleporting through a fight.</p>
+    <video controls playsinline preload="none" poster="images/leap_staff_video.jpg" src="media/leap_staff.mp4"></video></section>
+  <section id="storm_staff"><h2>Storm staffs</h2><p>A white tornado moving through a group of enemies.</p>
+    <video controls playsinline preload="none" poster="images/storm_staff_video.jpg" src="media/storm_staff.mp4"></video></section>
+  <section id="void_staff"><h2>Void staffs</h2><p>Enemies being pulled into the vortex (recorded with an earlier staff model).</p>
+    <video controls playsinline preload="none" poster="images/void_staff_video.jpg" src="media/void_staff.mp4"></video></section>
+  <section id="wall_staff"><h2>Wall staffs</h2><p>A green wall, a glowing brick wall and an ice wall that turns to stone.</p>
+    <video controls playsinline preload="none" poster="images/wall_staff_video.jpg" src="media/wall_staff.mp4"></video></section>
+</main>
+<script>
+  // Coming from a link like #sling: start that video right away (muted if the browser blocks sound).
+  const s = document.getElementById(location.hash.slice(1));
+  const v = s && s.querySelector('video');
+  if (v) v.play().catch(() => { v.muted = true; v.play().catch(() => {}); });
+</script>
+</body>
+</html>
